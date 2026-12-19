@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "candlekit"
+version = "0.1.0"
+description = "Cross-platform toolkit for candleLight/gs_usb USB-CAN adapters: arbitrary bitrates, timing math, logging and bus statistics"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "JohnatanLivingston" }]
+keywords = ["can", "canbus", "gs_usb", "candlelight", "automotive", "python-can"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Hardware",
+]
+dependencies = ["python-can>=4.3", "pyusb>=1.2", "gs-usb>=0.3"]
+
+[project.optional-dependencies]
+windows = ["libusb-package"]
+test = ["pytest>=8"]
+
+[project.scripts]
+candlekit = "candlekit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/JohnatanLivingston/candlekit"
+Issues = "https://github.com/JohnatanLivingston/candlekit/issues"
+
+[tool.setuptools.packages.find]
+include = ["candlekit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["--basetemp=.pytest-tmp"]
