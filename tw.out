@@ -1,0 +1,11 @@
+  WARNING: The scripts docutils.exe, rst2html.exe, rst2html4.exe, rst2html5.exe, rst2latex.exe, rst2man.exe, rst2odt.exe, rst2pseudoxml.exe, rst2s5.exe, rst2xetex.exe and rst2xml.exe are installed in 'C:\Users\Tesla\AppData\Local\Python\pythoncore-3.15-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markdown-it.exe is installed in 'C:\Users\Tesla\AppData\Local\Python\pythoncore-3.15-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script keyring.exe is installed in 'C:\Users\Tesla\AppData\Local\Python\pythoncore-3.15-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script twine.exe is installed in 'C:\Users\Tesla\AppData\Local\Python\pythoncore-3.15-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: C:\Users\Tesla\AppData\Local\Python\pythoncore-3.15-64\python.exe -m pip install --upgrade pip

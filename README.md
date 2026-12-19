@@ -1,4 +1,6 @@
-# candlekit
+# candlekit-can
+
+The import name is `candlekit`.
 
 Toolkit for candleLight and gs_usb USB-CAN adapters.
 
@@ -29,7 +31,7 @@ bus = adapters.open_bus("002B002132344B1339313038", 125_000)
 ## Install
 
 ```
-pip install candlekit
+pip install candlekit-can
 ```
 
 On Windows, install `libusb-package` so a libusb DLL is found without a system
