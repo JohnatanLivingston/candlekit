@@ -1,0 +1,10 @@
+include LICENSE
+include README.md
+include CHANGELOG.md
+prune .git
+prune .pytest-tmp
+prune .pytest_cache
+prune dist
+prune candlekit.egg-info
+prune candlekit_can.egg-info
+global-exclude *.bak
