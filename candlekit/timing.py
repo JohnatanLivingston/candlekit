@@ -125,7 +125,7 @@ def patched(timing: Timing) -> Iterator[None]:
 
     original = can.BitTiming.from_sample_point.__func__
 
-    def from_sample_point(cls, f_clock, bitrate, sample_point=69.0):
+    def from_sample_point(cls, f_clock, bitrate, sample_point=69.0, limits=None):
         del f_clock, bitrate, sample_point
         return build(timing)
 

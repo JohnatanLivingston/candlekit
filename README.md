@@ -12,7 +12,7 @@ timings for any rate, and logs in formats other tools can read.
 
 Setting a non-standard bitrate on these adapters fails twice over:
 
-1. `python-can` validates the BRP into `1..64`. An adapter clocked at 170 MHz
+1. `python-can` caps the BRP at 32 in `from_sample_point`, the ISO minimum range. An adapter clocked at 170 MHz
    needs BRP 68 to reach exactly 125 kbit/s, so the constructor rejects the
    only correct answer.
 2. `gs_usb` ignores the `timing` you pass and rebuilds one internally from the
@@ -40,6 +40,10 @@ wide driver setup:
 ```
 pip install candlekit[windows]
 ```
+
+## Requirements
+
+`python-can>=4.7`. `BitTimingLimits` does not exist in earlier releases, and the monkeypatch in `timing.patched` depends on the `from_sample_point` signature.
 
 ## Command line
 

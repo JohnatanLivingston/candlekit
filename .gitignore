@@ -10,3 +10,4 @@ venv/
 *.log
 *.asc
 .venv*/
+*.bak

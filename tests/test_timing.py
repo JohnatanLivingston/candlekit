@@ -69,3 +69,12 @@ def test_rejects_bad_bitrate():
 def test_rejects_bad_sample_point():
     with pytest.raises(timing.TimingError):
         timing.compute(F_CLOCK, 500_000, sample_point=0.99)
+
+
+def test_patch_accepts_limits_argument():
+    result = timing.compute(F_CLOCK, 125_000)
+    with timing.patched(result):
+        rebuilt = can.BitTiming.from_sample_point(
+            F_CLOCK, 125_000, 87.5, limits=can.BitTimingLimits(brp_max=512)
+        )
+        assert rebuilt.brp == 68
