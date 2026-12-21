@@ -29,8 +29,8 @@ test = ["pytest>=8"]
 candlekit = "candlekit.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/JohnatanLivingston/candlekit"
-Issues = "https://github.com/JohnatanLivingston/candlekit/issues"
+Homepage = "https://github.com/JohnatanLivingston/candlekit-can"
+Issues = "https://github.com/JohnatanLivingston/candlekit-can/issues"
 
 [tool.setuptools.packages.find]
 include = ["candlekit*"]

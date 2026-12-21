@@ -4,6 +4,8 @@ The import name is `candlekit`.
 
 Toolkit for candleLight and gs_usb USB-CAN adapters.
 
+Not a replacement for `python-can-candle`, which drives candleLight hardware. This sits beside it and supplies the parts a bus driver leaves out: arbitrary bitrate timing, serial-first adapter selection, and log output.
+
 Most CAN tooling assumes Linux, and assumes 250 kbit/s or 500 kbit/s. Neither
 holds on a bench. This library addresses adapters by serial, computes exact bit
 timings for any rate, and logs in formats other tools can read.
